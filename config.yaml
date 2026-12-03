@@ -1,0 +1,52 @@
+# LLM visibility tracker config. Edit freely.
+
+brand:
+  name: Ahooga
+  domain: ahooga.bike
+  # Any of these in an answer counts as a mention (case-insensitive, whole word)
+  aliases: ["Ahooga", "ahooga.bike"]
+
+# Competitors to benchmark share of voice against. Name: [aliases]
+competitors:
+  Brompton: ["Brompton"]
+  Tern: ["Tern"]
+  Vello: ["Vello"]
+  Gocycle: ["Gocycle"]
+  Dahon: ["Dahon"]
+  Fiido: ["Fiido"]
+  Engwe: ["Engwe"]
+  ADO: ["ADO Air", "ADO A20", "ADO bike", "ADO e-bike"]
+  Riese & Müller: ["Riese & Müller", "Riese und Müller", "Riese & Muller", "Birdy"]
+  Decathlon: ["Decathlon", "Btwin", "B'Twin"]
+  Hummingbird: ["Hummingbird"]
+
+# How many times each prompt is asked per engine per run.
+# LLM answers vary between runs, so >1 gives a stable average.
+runs_per_prompt: 3
+
+# Parallel API calls (lower it if you hit rate limits)
+max_workers: 6
+
+# Engines. An engine runs only if enabled AND its API key env var is set.
+# Check model names against each provider's docs; they change often.
+engines:
+  chatgpt:
+    enabled: true
+    provider: openai
+    model: gpt-5
+    key_env: OPENAI_API_KEY
+  perplexity:
+    enabled: true
+    provider: perplexity
+    model: sonar
+    key_env: PERPLEXITY_API_KEY
+  gemini:
+    enabled: true
+    provider: gemini
+    model: gemini-2.5-flash
+    key_env: GEMINI_API_KEY
+  claude:
+    enabled: true
+    provider: anthropic
+    model: claude-sonnet-5-5
+    key_env: ANTHROPIC_API_KEY

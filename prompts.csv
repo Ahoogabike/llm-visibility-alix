@@ -1,0 +1,49 @@
+id,lang,market,intent,prompt
+en01,en,GB,category,What is the best folding e-bike in 2026?
+en02,en,GB,category,Which folding electric bikes are worth buying for city commuting?
+en03,en,GB,category,What are the best premium folding e-bikes made in Europe?
+en04,en,GB,comparison,What are the best alternatives to the Brompton Electric?
+en05,en,GB,comparison,Brompton vs Tern vs other folding e-bikes: which should I buy?
+en06,en,GB,use-case,I commute by train and need a folding e-bike that is light and folds fast. What do you recommend?
+en07,en,GB,use-case,Best folding e-bike for a small apartment with no bike storage
+en08,en,GB,use-case,Which folding e-bike has the best range for longer commutes?
+en09,en,GB,budget,What is the best folding e-bike between £2000 and £3500?
+en10,en,GB,use-case,Best folding e-bike to keep on a boat or in a campervan
+en11,en,GB,brand,What do you know about Ahooga folding bikes? Are they any good?
+en12,en,GB,brand,Ahooga Max vs Brompton Electric: which is better?
+fr01,fr,BE,category,Quel est le meilleur vélo électrique pliant en 2026 ?
+fr02,fr,BE,category,Quels vélos pliants électriques recommandes-tu pour aller au travail en ville ?
+fr03,fr,FR,category,Quelles sont les meilleures marques de vélo électrique pliant haut de gamme ?
+fr04,fr,FR,comparison,Quelles alternatives au Brompton électrique ?
+fr05,fr,BE,use-case,Je prends le train tous les jours : quel vélo électrique pliant léger choisir ?
+fr06,fr,BE,use-case,Quel vélo électrique pliant pour un petit appartement à Bruxelles ?
+fr07,fr,FR,use-case,Vélo électrique pliant avec la meilleure autonomie
+fr08,fr,FR,budget,Meilleur vélo électrique pliant entre 2000 et 3500 euros
+fr09,fr,BE,category,Vélo pliant électrique belge : quelles marques ?
+fr10,fr,BE,local,Où essayer un vélo électrique pliant à Bruxelles ?
+fr11,fr,BE,brand,Que penses-tu des vélos pliants Ahooga ?
+fr12,fr,FR,brand,Ahooga Max ou Brompton électrique : lequel choisir ?
+nl01,nl,BE,category,Wat is de beste elektrische vouwfiets in 2026?
+nl02,nl,NL,category,Welke elektrische vouwfiets is het beste voor woon-werkverkeer?
+nl03,nl,NL,category,Wat zijn de beste premium elektrische vouwfietsen?
+nl04,nl,NL,comparison,Wat zijn goede alternatieven voor de Brompton Electric?
+nl05,nl,NL,use-case,Ik pendel met de trein: welke lichte elektrische vouwfiets raad je aan?
+nl06,nl,BE,use-case,Elektrische vouwfiets voor een klein appartement zonder fietsenstalling
+nl07,nl,NL,use-case,Elektrische vouwfiets met het grootste bereik
+nl08,nl,NL,budget,Beste elektrische vouwfiets tussen 2000 en 3500 euro
+nl09,nl,BE,category,Belgische merken van elektrische vouwfietsen
+nl10,nl,BE,local,Waar kan ik een elektrische vouwfiets testen in Vlaanderen?
+nl11,nl,BE,brand,Wat vind je van Ahooga vouwfietsen?
+nl12,nl,NL,brand,Ahooga Max of Brompton Electric: welke is beter?
+de01,de,DE,category,Was ist das beste E-Klapprad 2026?
+de02,de,DE,category,Welches E-Faltrad empfiehlst du zum Pendeln in der Stadt?
+de03,de,DE,category,Was sind die besten Premium-E-Falträder?
+de04,de,DE,comparison,Welche Alternativen gibt es zum Brompton Electric?
+de05,de,DE,use-case,Ich pendle mit der Bahn: welches leichte E-Klapprad passt am besten?
+de06,de,DE,use-case,E-Klapprad für eine kleine Wohnung ohne Fahrradkeller
+de07,de,DE,use-case,E-Faltrad mit der größten Reichweite
+de08,de,DE,budget,Bestes E-Klapprad zwischen 2000 und 3500 Euro
+de09,de,DE,use-case,E-Klapprad für Wohnmobil oder Boot
+de10,de,DE,local,Wo kann ich in Deutschland ein E-Faltrad Probe fahren?
+de11,de,DE,brand,Was hältst du von Ahooga Falträdern?
+de12,de,DE,brand,Ahooga Max oder Brompton Electric: was ist besser?
