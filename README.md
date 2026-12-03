@@ -17,6 +17,11 @@ Every Monday this tool asks ChatGPT, Perplexity, Gemini and Claude the 48 buyer 
 2. Go to Settings → Secrets and variables → Actions and add `OPENAI_API_KEY`, `PERPLEXITY_API_KEY`, `GEMINI_API_KEY` and `ANTHROPIC_API_KEY`. An engine with no key is skipped.
 3. Go to Actions → Weekly LLM visibility → Run workflow to get a first baseline. After that it runs every Monday. Results go to `data/scores.csv` and `data/raw_<date>.jsonl`, and the report goes to `report.html`.
 
+## Hosting the report on Cloudflare
+`wrangler.jsonc` serves the `site/` folder as static assets. The weekly workflow copies the new report to `site/index.html` and pushes it, which triggers a Cloudflare redeploy.
+In the Cloudflare project's build settings, leave the build command empty and set the deploy command to `npx wrangler deploy`.
+The report contains competitive data, so put the worker behind Cloudflare Access (Zero Trust → Access → Applications) and restrict it to @ahooga.bike emails.
+
 ## Run locally
 ```
 pip install requests pyyaml

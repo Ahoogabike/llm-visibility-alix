@@ -1,0 +1,35 @@
+name: Weekly LLM visibility
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 06:17 Brussels (winter time)
+  workflow_dispatch:        # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Ask the engines
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python run.py
+      - run: python report.py && cp report.html site/index.html
+      - name: Save results
+        run: |
+          git config user.name "visibility-bot"
+          git config user.email "visibility-bot@users.noreply.github.com"
+          git add data report.html site/index.html
+          git commit -m "Visibility run $(date +%F)" || echo "nothing to commit"
+          git push
